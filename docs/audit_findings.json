@@ -1,0 +1,121 @@
+{
+    "verdict": "PASS",
+    "auditor": "Adi (QA)",
+    "iteration": 14,
+    "scores": {
+        "qa_functional": 10,
+        "uiux_visual": 10,
+        "auto_mobile_score": 100,
+        "auto_visual_score": 100
+    },
+    "findings": [
+        {
+            "id": "QA-009",
+            "category": "feature_gap",
+            "report": "qa",
+            "severity": "high",
+            "owner": "Winda",
+            "area": "Revisi #4: 12 Latar Sub-Bioma Stage",
+            "file": "assets/images/, assets/data/levels_seed.json",
+            "description": "Sebelumnya 12 latar sub-bioma Revisi #4 belum dibuat di assets/images/.",
+            "fix": "Seluruh 12 latar sub-bioma 16-bit pixel art (bg_sumatra_canyon_lake.png s/d bg_papua_glacier_peak.png) telah tersedia di assets/images/ dan terhubung ke 60 stage di levels_seed.json.",
+            "status": "fixed"
+        },
+        {
+            "id": "QA-010",
+            "category": "bug",
+            "report": "qa",
+            "severity": "high",
+            "owner": "Iwar",
+            "area": "StagePreviewSheet Precache & Ukuran world_map_nusantara.png",
+            "file": "lib/presentation/widgets/stage_preview_sheet.dart, assets/images/world_map_nusantara.png",
+            "description": "Sebelumnya world_map_nusantara.png 1.49MB dan StagePreviewSheet tidak precache gambar bioma.",
+            "fix": "world_map_nusantara.png dikompres menjadi 298,831 B dan StagePreviewSheet precache aktif dengan cacheWidth konsisten.",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-015",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "high",
+            "owner": "Iwar",
+            "area": "Pin Jawa vs Bali & Grid Level 5x2 di 844x390",
+            "file": "lib/presentation/widgets/world_map_components.dart, lib/presentation/widgets/world_level_grid.dart",
+            "description": "Sebelumnya pin Jawa dan Bali berimpit serta baris level terpotong di 844x390.",
+            "fix": "Seluruh 6 pin terpisah bersih dan grid 5x2 menampilkan 10 stage utuh di 844x390.",
+            "status": "fixed"
+        },
+        {
+            "id": "QA-011",
+            "category": "bug",
+            "report": "qa",
+            "severity": "high",
+            "owner": "Iwar",
+            "area": "Modularisasi book_reader_dialog.dart (audit_mobile_fast.mjs Score 100/100)",
+            "file": "lib/presentation/widgets/book_reader_dialog.dart",
+            "description": "Sebelumnya book_reader_dialog.dart berjumlah 557 baris sehingga auto_mobile_score turun ke 92.",
+            "fix": "book_reader_dialog.dart telah dimodularisasi menjadi 213 baris (<450) dan audit_mobile_fast.mjs kini mencetak auto_mobile_score: 100 dengan auto_issues: [].",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-011",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "high",
+            "owner": "Winda",
+            "area": "Regenerasi boss_rangda.png & card_borneo.png / bg_borneo_village.png (Revisi #6)",
+            "file": "assets/images/enemies/boss_rangda.png, assets/images/card_borneo.png, assets/images/bg_borneo_village.png",
+            "description": "Sebelumnya boss_rangda.png berbentuk blok kasar dan card_borneo.png menempelkan Rumah Betang melayang dengan smear cyan.",
+            "fix": "boss_rangda.png (256x256 RGBA) telah diregenerasi menjadi sprite 16-bit tajam, dan card_borneo.png (1376x768) serta bg_borneo_village.png menempatkan Rumah Betang kokoh di tepi sungai tanpa smear cyan (terverifikasi di desktop-02b-worldmap-borneo.png & landscape-02d-worldmap-borneo.png).",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-017",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "high",
+            "owner": "Iwar",
+            "area": "Teks Terpotong Elipsis (...) di Gameplay HUD 844x390 & WorldMap Desktop 1280x800",
+            "file": "lib/presentation/widgets/hud_top_zones.dart, lib/presentation/widgets/level_node_tile.dart",
+            "description": "Sebelumnya HudCenterLevelPlaque memotong 'Lembah Harau Min...' dan LevelNodeTile._buildWideContent memotong subjudul kartu level dengan '...'.",
+            "fix": "FittedBox(fit: BoxFit.scaleDown) diterapkan di kedua komponen; terverifikasi pada landscape-04-gameplay.png ('Lembah Harau Minang' utuh) dan desktop-02-worldmap-sumatra.png (seluruh 10 kartu level tampil penuh tanpa '...').",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-018",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "medium",
+            "owner": "Winda",
+            "area": "Seam Cermin Rorschach Latar Parallax bg_world_sumatra.png & Sub-Bioma",
+            "file": "lib/game/gameplay_atmosphere_painter.dart, assets/images/bg_world_sumatra.png",
+            "description": "Sebelumnya sisi kanan layar gameplay memperlihatkan cerminan simetris air terjun dan pulau karena TileMode.mirror.",
+            "fix": "gameplay_atmosphere_painter.dart kini memakai TileMode.repeated untuk seluruh latar dan bg_world_sumatra.png tersambung mulus pada landscape-04-gameplay.png.",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-016",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "high",
+            "owner": "Iwar",
+            "area": "Verifikasi Screenshot Live Multi-Layar (Termasuk BookReaderDialog & Gameplay 1-1)",
+            "file": "docs/audit-ui/summary.json, build/web/",
+            "description": "Sebelumnya screenshot layar dalam docs/audit-ui/ belum diperbarui pasca perbaikan Iterasi 8.",
+            "fix": "Seluruh 20 screenshot di docs/audit-ui/ (termasuk landscape-04-gameplay.png, landscape-05b-shop-books.png, landscape-09-book-reader.png, & worldmap Borneo) telah diperbarui dengan summary.json auto_visual_score: 100.",
+            "status": "fixed"
+        },
+        {
+            "id": "UIUX-019",
+            "category": "uiux",
+            "report": "uiux",
+            "severity": "high",
+            "owner": "Winda",
+            "area": "Revisi #8: Gambar card_home_pilih_pulau.png & card_home_toko_pustaka.png Masih Buram Upscale + Artefak Padding Tepi",
+            "file": "assets/images/ui/card_home_pilih_pulau.png, assets/images/ui/card_home_toko_pustaka.png",
+            "description": "Sementara card_home_pusaka_budaya.png (640x400) dan 3 ribbon_icon_*.png (256x256) sudah diregenerasi tajam HD, card_home_pilih_pulau.png (640x400) dan card_home_toko_pustaka.png (640x400) masih berupa hasil upscale/padding aset lama beresolusi rendah yang buram ('kurang jelas, kurang hd') dengan artefak smear vertikal + garis putus-putus putih di tepi atas/bawah card_home_pilih_pulau.png serta strip diagonal hijau di tepi atas/bawah card_home_toko_pustaka.png.",
+            "fix": "Diekstrak bersih 16:10 (640x400) tanpa artefak tepi dari mockup 1672x941 di docs/client-attachments/, direbuild build/web, & terverifikasi di docs/audit-ui/landscape-01-home.png.",
+            "status": "fixed"
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 160" width="32" height="160" role="img" aria-label="Nusantara Book Spine Ribbon Ornament">
+  <rect x="13" y="0" width="6" height="160" fill="#4A2511" rx="2"/>
+  <rect x="14" y="2" width="4" height="156" fill="#7C4422" rx="1"/>
+  <path d="M9 10 H23 V132 L16 123 L9 132 Z" fill="#C62828" stroke="#1F140E" stroke-width="2"/>
+  <path d="M12 12 H20 V126 L16 120 L12 126 Z" fill="#D32F2F"/>
+  <polygon points="16,24 21,29 16,34 11,29" fill="#FFD54F" stroke="#1F140E" stroke-width="1.2"/>
+  <polygon points="16,70 21,75 16,80 11,75" fill="#F5E6CA" stroke="#1F140E" stroke-width="1.2"/>
+  <polygon points="16,102 20,106 16,110 12,106" fill="#FFD54F" stroke="#1F140E" stroke-width="1.2"/>
+</svg>

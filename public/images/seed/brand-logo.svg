@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="Nusantara Quest: Petualangan Pixel 2D">
+  <defs>
+    <linearGradient id="woodFrameLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A35E31"/>
+      <stop offset="55%" stop-color="#7C4422"/>
+      <stop offset="100%" stop-color="#4A2511"/>
+    </linearGradient>
+    <linearGradient id="goldCrestLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Crest: Tongkonan Roof + Nusantara Diamond -->
+  <g transform="translate(8, 8)">
+    <rect x="0" y="0" width="80" height="80" rx="18" fill="url(#woodFrameLight)" stroke="#1F140E" stroke-width="3"/>
+    <rect x="5" y="5" width="70" height="70" rx="13" fill="none" stroke="#D97706" stroke-width="1.5" opacity="0.7"/>
+    <!-- Sky Pixel Backdrop Inside Emblem -->
+    <rect x="10" y="10" width="60" height="60" rx="10" fill="#1E88E5"/>
+    <rect x="10" y="42" width="60" height="28" rx="4" fill="#2E7D32"/>
+    <!-- Tongkonan Sweeping Saddle Roof -->
+    <path d="M16 38 Q40 48 64 38 L58 24 Q40 33 22 24 Z" fill="url(#goldCrestLight)" stroke="#1F140E" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="28" y="38" width="24" height="18" fill="#8D4B24" stroke="#1F140E" stroke-width="2"/>
+    <!-- Red-White Flag Accent & Toraja Diamond -->
+    <polygon points="40,14 48,22 40,30 32,22" fill="#C62828" stroke="#FFF3E0" stroke-width="1.5"/>
+    <polygon points="40,18 44,22 40,26 36,22" fill="#FFD54F"/>
+  </g>
+
+  <!-- Brand Wordmark (Dark Text for Light/Parchment Surfaces) -->
+  <g transform="translate(102, 14)">
+    <text x="0" y="24" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="25" font-weight="900" letter-spacing="-0.4" fill="#1F140E">NUSANTARA</text>
+    <text x="164" y="24" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="25" font-weight="900" letter-spacing="-0.4" fill="#B45309">QUEST</text>
+
+    <!-- Badge Pill with >= 8px vertical clearance above/below -->
+    <rect x="0" y="33" width="114" height="20" rx="10" fill="#C62828"/>
+    <text x="57" y="47" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.8" fill="#FFF3E0">2D PIXEL EDITION</text>
+
+    <!-- Tagline placed 10px below badge pill -->
+    <text x="0" y="72" font-family="'Plus Jakarta Sans', 'Inter', system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#4A2511">Petualangan Budaya Nusantara</text>
+  </g>
+</svg>

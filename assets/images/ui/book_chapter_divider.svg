@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 24" width="320" height="24" role="img" aria-label="Nusantara Parchment Chapter Divider">
+  <line x1="8" y1="12" x2="128" y2="12" stroke="#7C4422" stroke-width="2" stroke-linecap="round"/>
+  <line x1="192" y1="12" x2="312" y2="12" stroke="#7C4422" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="15" x2="122" y2="15" stroke="#D5B37C" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="198" y1="15" x2="296" y2="15" stroke="#D5B37C" stroke-width="1.2" stroke-linecap="round"/>
+  <polygon points="140,12 148,7 156,12 148,17" fill="#C62828" stroke="#1F140E" stroke-width="1.3"/>
+  <polygon points="160,3 170,12 160,21 150,12" fill="#FFD54F" stroke="#1F140E" stroke-width="1.5"/>
+  <polygon points="160,8 164,12 160,16 156,12" fill="#4A2511"/>
+  <polygon points="172,12 180,7 188,12 180,17" fill="#C62828" stroke="#1F140E" stroke-width="1.3"/>
+</svg>

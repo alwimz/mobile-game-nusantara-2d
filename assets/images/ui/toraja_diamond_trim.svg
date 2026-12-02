@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Toraja Diamond Tenun Ornament">
+  <polygon points="32,2 62,32 32,62 2,32" fill="#1F140E" stroke="#F5E6CA" stroke-width="2.5"/>
+  <polygon points="32,9 55,32 32,55 9,32" fill="#C62828" stroke="#F5E6CA" stroke-width="2"/>
+  <polygon points="32,17 47,32 32,47 17,32" fill="#F5E6CA" stroke="#1F140E" stroke-width="2"/>
+  <polygon points="32,24 40,32 32,40 24,32" fill="#FFD54F" stroke="#1F140E" stroke-width="1.5"/>
+  <circle cx="32" cy="13" r="1.5" fill="#FFD54F"/>
+  <circle cx="32" cy="51" r="1.5" fill="#FFD54F"/>
+  <circle cx="13" cy="32" r="1.5" fill="#FFD54F"/>
+  <circle cx="51" cy="32" r="1.5" fill="#FFD54F"/>
+</svg>
